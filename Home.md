@@ -4,8 +4,14 @@ Welcome to the ixqifeba.github.io wiki!
 To help me write, process and lay data points in my passage.  
 So I know in retrospect, where I was.
 
-Pages I liked:
+Pages that inspire:
 * http://readwildness.com
 
 Themes I liked:
 *
+
+
+### Tech tools:
+#### Fonts:
+* https://fonts.google.com/
+* https://fontsinuse.com/
