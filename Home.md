@@ -1,6 +1,6 @@
 Welcome to the ixqifeba.github.io wiki!
 
-**Goal: **
+**Goal:**  
 To help me write, process and lay data points in my passage.  
 So I know in retrospect, where I was.
 
