@@ -15,3 +15,7 @@ So I know in retrospect, where I was.
 #### Fonts:
 * https://fonts.google.com/
 * https://fontsinuse.com/
+
+#### Stock Images:
+* https://blog.snappa.com/free-stock-photos/ (listings)
+* https://unsplash.com/
