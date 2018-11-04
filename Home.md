@@ -4,6 +4,8 @@ So I know in retrospect, where I was.
 
 ### Pages that inspire:
 * http://readwildness.com
+* https://www.theparisreview.org/blog/2015/08/03/the-font-of-poetry-the-poetry-of-font/
+* http://fugitiverses.viraltexts.org/texts/2016-01-27-beautiful-snow/
 
 ### Themes I liked:
 *
